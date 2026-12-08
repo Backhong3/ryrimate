@@ -1,29 +1,187 @@
 # Ryrimate — Floating Lyrics for YouTube Music
 
-Live synced lyrics in a small floating window while you play songs in YouTube Music — original, pronunciation, and translation.
-J-pop, K-pop and pop. Display languages: English, 한국어, 日本語, 简体中文.
+**[English](#english) · [한국어](#한국어) · [日本語](#日本語) · [简体中文](#简体中文)**
 
-## Download
-- Latest APK: **[Ryrimate.apk](https://github.com/Backhong3/ryrimate/releases/latest/download/Ryrimate.apk)** (Android 8.0+)
-- All versions: [Releases](https://github.com/Backhong3/ryrimate/releases)
+**[⬇ Ryrimate.apk](https://github.com/Backhong3/ryrimate/releases/latest/download/Ryrimate.apk)** (Android 8.0+) · [Releases](https://github.com/Backhong3/ryrimate/releases) · [Privacy policy](https://backhong3.github.io/ryrimate/privacy.html) · Contact: bcodeh3@gmail.com · [Issues](https://github.com/Backhong3/ryrimate/issues)
 
-Install: open the downloaded file and allow "Install unknown apps" for your browser when Android asks.
-Language packs (translations) download automatically after you pick a language in the app. The app checks this page once a day and tells you when a new version is out.
+<p>
+<img src="images/overlay.png" width="420" alt="Lyrics window: original, pronunciation and translation in four display languages">
+<img src="images/onboarding.png" width="210" alt="First-run guide: choose a language">
+<img src="images/settings_about.png" width="210" alt="Settings: usage data, version, privacy policy, contact">
+</p>
 
-## Permissions
-- **Appear on top** — shows the lyrics window over YouTube Music.
-- **Notification access** — reads only the now-playing information (title, artist, position). Other notifications are never read, stored or sent.
-- **Notifications** — one silent notification with Earlier / Later / Report / Off buttons.
+---
 
-## Privacy
-Usage data sharing is **off by default**. See the [privacy policy](https://backhong3.github.io/ryrimate/privacy.html).
+## English
 
-Not affiliated with YouTube or Google.
+Ryrimate shows synced lyrics in a small floating window while you play songs in the YouTube Music app — the original line, its pronunciation in your own script, and a translation into your language.
+
+### Features
+- **Display language** — English, 한국어, 日本語, 简体中文. App text, pronunciation and translations follow the language you pick.
+- **Three lines per lyric** — original · pronunciation (romaji / romanized Korean, Hangul, or Katakana) · translation.
+- **Songs in your own language** — only the original is shown (with the next line as a preview), without repeating it as pronunciation or translation. Mixed lines are handled per line.
+- **Album-art colors** — the lyric colors are picked from the album art. Size, font and opacity are adjustable.
+- **Sync correction** — tap the lyrics the moment a new line starts, or nudge by 0.1 s with Earlier / Later in the notification. The correction is remembered per song and per output device.
+- **Report** — the Report button in the notification lets you choose what is wrong (out of sync, wrong lyrics, pronunciation, translation, missing song …) and add a note.
+
+### Install
+1. Download **[Ryrimate.apk](https://github.com/Backhong3/ryrimate/releases/latest/download/Ryrimate.apk)** on your phone. This is the only file you need.
+2. Open the downloaded file. When Android asks, allow **Install unknown apps** for your browser or file app.
+3. Open Ryrimate. The first-run guide walks you through language, permissions, optional usage data sharing, and how to use it.
+4. Play a song in YouTube Music.
+
+**Language packs** (translations) are downloaded automatically from this page after you choose a language. **Updates**: the app checks once a day and shows a notification when a new version is out. Tap it to download, then open the file to install over the old version — your settings are kept.
+
+### Permissions
+| Permission | Why |
+|---|---|
+| Appear on top | Shows the lyrics window over YouTube Music |
+| Notification access | Reads only YouTube Music's now-playing information (title, artist, position). Other notifications are never read, stored or sent |
+| Notifications | One silent notification with Earlier / Later / Report / Off buttons, and update notices |
+| Internet | Lyrics for songs not in the built-in database (LRCLIB), language packs and updates (GitHub), usage data only if you turn it on |
+
+### Privacy
+Usage data sharing is **off by default**. What is sent when you turn it on, and how to delete it, is in the [privacy policy](https://backhong3.github.io/ryrimate/privacy.html#en). The link is also in the app (first-run guide, Settings › About, Report screen).
+
+### Known limitations
+- Android only, and only with the YouTube Music app.
+- Japanese and Simplified Chinese translation packs are still being prepared. Until they are released, those languages show the original and pronunciation without translation. The English pack does not cover every song yet; new packs are released here as they grow.
+- Translations are machine-generated and then checked automatically, so some lines may read unnaturally. Please report them.
+- Songs not in the built-in database (about 3,200 songs) are looked up on LRCLIB and may have no translation, or no lyrics at all.
+- With Bluetooth audio, lyrics can run slightly ahead or behind. Tap to correct once; it is remembered for that device.
+- Not available on Google Play. Not affiliated with YouTube or Google.
+
+### Contact
+bcodeh3@gmail.com · [GitHub Issues](https://github.com/Backhong3/ryrimate/issues) (public — please do not post personal information).
 
 ---
 
 ## 한국어
-YouTube Music 으로 노래를 틀면 화면 위 작은 창에 원문 · 발음 · 번역 세 줄로 싱크 가사가 뜹니다.
-- 받기: [Ryrimate.apk](https://github.com/Backhong3/ryrimate/releases/latest/download/Ryrimate.apk) — 받은 파일을 열고, 안드로이드가 물으면 「출처를 알 수 없는 앱 설치」를 허용하세요.
-- 사용 기록 공유는 기본 꺼짐입니다. [개인정보처리방침](https://backhong3.github.io/ryrimate/privacy.html)
-- YouTube · Google 과 관계없는 개인 제작 앱입니다.
+
+Ryrimate 는 YouTube Music 앱으로 노래를 틀면 화면 위 작은 창에 싱크 가사를 띄운다 — 원문, 내 언어 글자로 적은 발음, 내 언어로 옮긴 번역.
+
+### 주요 기능
+- **표시 언어** — 한국어 · English · 日本語 · 简体中文. 앱 문구·발음·번역이 고른 언어를 따른다.
+- **가사 세 줄** — 원문 · 발음(한글 독음 / 로마자 / 가타카나) · 번역.
+- **내 언어 곡** — 고른 언어와 같은 언어의 곡은 원문만 보여 주고 다음 줄을 미리 보여 준다. 발음·번역 칸에 같은 글을 되풀이하지 않는다. 한 곡 안에 섞인 다른 언어 줄은 줄마다 따로 처리한다.
+- **앨범아트 색** — 가사 색을 앨범아트에서 고른다. 글자 크기·글꼴·투명도 조절.
+- **싱크 보정** — 새 줄이 시작되는 순간 가사를 탭하거나, 알림의 「빨리」·「늦게」로 0.1초씩 옮긴다. 보정값은 곡마다, 출력 기기마다 기억한다.
+- **신고** — 알림의 「신고」에서 무엇이 틀렸는지(싱크, 가사, 발음, 번역, 곡 없음 등) 고르고 메모를 붙인다.
+
+### 설치
+1. 폰에서 **[Ryrimate.apk](https://github.com/Backhong3/ryrimate/releases/latest/download/Ryrimate.apk)** 를 받는다. 받을 파일은 이것 하나다.
+2. 받은 파일을 연다. 안드로이드가 물으면 브라우저(또는 파일 앱)에 **출처를 알 수 없는 앱 설치**를 허용한다.
+3. Ryrimate 를 연다. 첫 실행 안내가 언어 · 권한 · 사용 기록 공유(선택) · 사용법을 차례로 보여 준다.
+4. YouTube Music 에서 노래를 튼다.
+
+**언어 팩**(번역)은 언어를 고르면 앱이 이 페이지에서 자동으로 받는다. **업데이트**: 앱이 하루 한 번 확인해 새 버전이 나오면 알림을 띄운다. 눌러서 받은 파일을 열면 기존 앱 위에 설치되고 설정은 그대로 남는다.
+
+### 필요한 권한
+| 권한 | 이유 |
+|---|---|
+| 다른 앱 위에 표시 | YouTube Music 위에 가사 창을 띄운다 |
+| 알림 접근 | YouTube Music 의 재생 정보(제목·가수·재생 위치)만 읽는다. 다른 알림은 읽지도 저장하지도 보내지도 않는다 |
+| 알림 | 빨리·늦게·신고·끄기 버튼이 있는 조용한 알림 1개, 업데이트 안내 |
+| 인터넷 | 내장 DB 에 없는 곡의 가사(LRCLIB), 언어 팩·업데이트(GitHub), 사용 기록(켠 경우에만) |
+
+### 개인정보
+사용 기록 공유는 **기본 꺼짐**이다. 켜면 무엇을 보내는지, 어떻게 지우는지는 [개인정보처리방침](https://backhong3.github.io/ryrimate/privacy.html#ko)에 있다. 앱 안에서도 첫 실행 안내 · 설정 › 앱 정보 · 신고 창에서 열 수 있다.
+
+### 알려진 한계
+- 안드로이드 전용, YouTube Music 앱에서만 동작한다.
+- 일본어·중국어 번역 팩은 아직 만드는 중이다. 나오기 전까지 두 언어는 원문과 발음만 보이고 번역이 없다. 영어 팩도 아직 모든 곡을 담지 않았고, 늘어나는 대로 여기에 새로 올린다.
+- 번역은 기계 번역 뒤 자동 검사를 거친 것이라 어색한 줄이 있을 수 있다. 신고해 주면 고친다.
+- 내장 DB(약 3,200곡)에 없는 곡은 LRCLIB 에서 찾으며, 번역이 없거나 가사를 못 찾을 수 있다.
+- 블루투스 출력에서는 가사가 조금 빠르거나 늦을 수 있다. 한 번 탭해 맞추면 그 기기에 기억된다.
+- Google Play 에는 없다. YouTube · Google 과 관계없는 개인 제작 앱이다.
+
+### 문의
+bcodeh3@gmail.com · [GitHub Issues](https://github.com/Backhong3/ryrimate/issues)(공개 게시판이므로 개인정보는 적지 않는다).
+
+---
+
+## 日本語
+
+Ryrimate は、YouTube Music アプリで曲を再生すると、画面上の小さなウィンドウに同期歌詞を表示します。原文、あなたの文字で書いた読み方、あなたの言語への翻訳の3行です。
+
+### 主な機能
+- **表示言語** — 日本語・English・한국어・简体中文。アプリの文言・読み方・翻訳が選んだ言語に合わせて変わります。
+- **歌詞3行** — 原文・読み方(カタカナ / ローマ字 / ハングル)・翻訳。
+- **自分の言語の曲** — 選んだ言語と同じ言語の曲は原文だけを表示し、次の行をプレビューします。読み方・翻訳に同じ文を繰り返しません。1曲の中に混ざった別の言語の行は行ごとに処理します。
+- **アルバムアートの色** — 歌詞の色をアルバムアートから選びます。文字サイズ・フォント・透明度も調整できます。
+- **同期の補正** — 新しい行が始まる瞬間に歌詞をタップするか、通知の「早く」「遅く」で0.1秒ずつずらします。補正は曲ごと・出力機器ごとに記憶されます。
+- **報告** — 通知の「報告」から、何が違うか(同期・歌詞・読み方・翻訳・曲がない など)を選び、メモを付けられます。
+
+### インストール
+1. スマートフォンで **[Ryrimate.apk](https://github.com/Backhong3/ryrimate/releases/latest/download/Ryrimate.apk)** をダウンロードします。必要なファイルはこれだけです。
+2. ダウンロードしたファイルを開きます。Android に聞かれたら、ブラウザ(またはファイルアプリ)に **不明なアプリのインストール** を許可します。
+3. Ryrimate を開きます。初回ガイドが言語・権限・利用データの共有(任意)・使い方を順に案内します。
+4. YouTube Music で曲を再生します。
+
+**言語パック**(翻訳)は、言語を選ぶとアプリがこのページから自動でダウンロードします。**アップデート**: アプリが1日1回確認し、新しいバージョンがあると通知します。タップしてダウンロードしたファイルを開くと上書きインストールされ、設定はそのまま残ります。
+
+### 必要な権限
+| 権限 | 理由 |
+|---|---|
+| 他のアプリの上に表示 | YouTube Music の上に歌詞ウィンドウを表示します |
+| 通知へのアクセス | YouTube Music の再生情報(曲名・アーティスト・再生位置)だけを読み取ります。ほかの通知は読み取り・保存・送信しません |
+| 通知 | 「早く・遅く・報告・オフ」ボタン付きの静かな通知1件と、アップデートのお知らせ |
+| インターネット | 内蔵データベースにない曲の歌詞(LRCLIB)、言語パック・アップデート(GitHub)、利用データ(オンにした場合のみ) |
+
+### プライバシー
+利用データの共有は **初期設定でオフ** です。オンにしたときに送る内容と削除方法は [プライバシーポリシー](https://backhong3.github.io/ryrimate/privacy.html#ja) にあります。アプリ内でも初回ガイド・設定 › アプリ情報・報告画面から開けます。
+
+### 既知の制限
+- Android 専用で、YouTube Music アプリでのみ動作します。
+- 日本語と中国語の翻訳パックはまだ準備中です。公開されるまで、この2言語では原文と読み方だけが表示され、翻訳はありません。英語パックもまだすべての曲を含んでおらず、増えしだいここで公開します。
+- 翻訳は機械翻訳のあと自動チェックを通したもので、不自然な行があるかもしれません。報告していただければ直します。
+- 内蔵データベース(約3,200曲)にない曲は LRCLIB で検索するため、翻訳がない、または歌詞が見つからないことがあります。
+- Bluetooth 出力では歌詞が少し早い・遅いことがあります。一度タップして合わせると、その機器に記憶されます。
+- Google Play では配布していません。YouTube・Google とは関係のない個人制作アプリです。
+
+### お問い合わせ
+bcodeh3@gmail.com · [GitHub Issues](https://github.com/Backhong3/ryrimate/issues)(公開の掲示板のため、個人情報は書かないでください)。
+
+---
+
+## 简体中文
+
+在 YouTube Music 应用中播放歌曲时，Ryrimate 会在屏幕上方的小窗口中显示同步歌词：原文、用你熟悉的文字写出的发音，以及翻译成你的语言的译文。
+
+### 主要功能
+- **显示语言** — 简体中文 · English · 한국어 · 日本語。应用文字、发音和翻译都跟随所选语言。
+- **每句三行** — 原文 · 发音（罗马音 / 韩文 / 片假名）· 翻译。
+- **母语歌曲** — 与所选语言相同的歌曲只显示原文，并预览下一句，不会在发音和翻译栏重复同样的文字。同一首歌里混入的其他语言歌词逐句处理。
+- **专辑封面配色** — 歌词颜色取自专辑封面。可调整字号、字体和透明度。
+- **同步校准** — 在新一句开始的瞬间点一下歌词，或用通知里的「提前」「推迟」每次调整 0.1 秒。校准值按歌曲、按输出设备分别记住。
+- **反馈** — 通过通知里的「反馈」选择问题类型（不同步、歌词、发音、翻译、没有这首歌等）并附上备注。
+
+### 安装
+1. 在手机上下载 **[Ryrimate.apk](https://github.com/Backhong3/ryrimate/releases/latest/download/Ryrimate.apk)**。只需要这一个文件。
+2. 打开下载的文件。Android 询问时，为浏览器（或文件应用）允许 **安装未知应用**。
+3. 打开 Ryrimate。首次使用引导会依次说明语言、权限、使用记录共享（可选）和使用方法。
+4. 在 YouTube Music 中播放歌曲。
+
+**语言包**（翻译）会在你选择语言后由应用从本页面自动下载。**更新**：应用每天检查一次，有新版本时发出通知。点击下载后打开文件即可覆盖安装，设置会保留。
+
+### 所需权限
+| 权限 | 原因 |
+|---|---|
+| 显示在其他应用上层 | 在 YouTube Music 上方显示歌词窗口 |
+| 通知使用权 | 只读取 YouTube Music 的播放信息（歌名、歌手、播放位置）。不读取、保存或发送其他通知 |
+| 通知 | 一条带「提前・推迟・反馈・关闭」按钮的静音通知，以及更新提示 |
+| 网络 | 内置数据库中没有的歌曲歌词（LRCLIB）、语言包与更新（GitHub）、使用记录（仅在开启时） |
+
+### 隐私
+使用记录共享 **默认关闭**。开启后发送哪些内容、如何删除，请见 [隐私政策](https://backhong3.github.io/ryrimate/privacy.html#zh)。在应用内也可从首次使用引导、设置 › 关于应用、反馈页面打开。
+
+### 已知限制
+- 仅支持 Android，且只适用于 YouTube Music 应用。
+- 日语和中文翻译包仍在制作中。发布之前，这两种语言只显示原文和发音，没有翻译。英语包也尚未覆盖所有歌曲，会随着增加在这里发布。
+- 翻译由机器翻译生成并经过自动检查，部分句子可能不够自然。欢迎反馈。
+- 内置数据库（约 3,200 首）中没有的歌曲会在 LRCLIB 查找，可能没有翻译，或找不到歌词。
+- 使用蓝牙输出时，歌词可能略早或略晚。点一下校准后，该设备会记住。
+- 未在 Google Play 上架。本应用为个人制作，与 YouTube・Google 无关。
+
+### 联系方式
+bcodeh3@gmail.com · [GitHub Issues](https://github.com/Backhong3/ryrimate/issues)（公开平台，请勿填写个人信息）。
