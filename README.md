@@ -4,6 +4,8 @@
 
 **[⬇ Ryrimate.apk](https://github.com/Backhong3/ryrimate/releases/latest/download/Ryrimate.apk)** (Android 8.0+) · [Releases](https://github.com/Backhong3/ryrimate/releases) · [Privacy policy](https://backhong3.github.io/ryrimate/privacy.html) · Contact: bcodeh3@gmail.com · [Issues](https://github.com/Backhong3/ryrimate/issues)
 
+**Follow:** [YouTube](https://www.youtube.com/@ryrimate) · [TikTok](https://www.tiktok.com/@ryrimate) · [Instagram](https://www.instagram.com/ryrimate/) · [Threads](https://www.threads.com/@ryrimate) · [X](https://x.com/ryrimate) · [Bluesky](https://bsky.app/profile/ryrimate.bsky.social) · [Reddit](https://www.reddit.com/user/Ryrimate) · [All links](https://backhong3.github.io/ryrimate/links.html)
+
 <p>
 <img src="images/overlay.png" width="420" alt="Lyrics window: original, pronunciation and translation in four display languages">
 <img src="images/onboarding.png" width="210" alt="First-run guide: choose a language">
