@@ -1,5 +1,7 @@
 # Ryrimate — Floating Lyrics for YouTube Music, Spotify and Apple Music
 
+**Ryrimate = Read Your Lyrics + mate** — a friend beside your music that helps you read the lyrics while you do other things.
+
 **[English](#english) · [한국어](#한국어) · [日本語](#日本語) · [简体中文](#简体中文)**
 
 **[⬇ Ryrimate.apk](https://github.com/Backhong3/ryrimate/releases/latest/download/Ryrimate.apk)** (Android 8.0+) · [Releases](https://github.com/Backhong3/ryrimate/releases) · [Privacy policy](https://backhong3.github.io/ryrimate/privacy.html) · Contact: bcodeh3@gmail.com · [Issues](https://github.com/Backhong3/ryrimate/issues)
@@ -60,6 +62,8 @@ bcodeh3@gmail.com · [GitHub Issues](https://github.com/Backhong3/ryrimate/issue
 
 Ryrimate 는 YouTube Music · Spotify · Apple Music 으로 노래를 틀면 화면 위 작은 창에 싱크 가사를 띄운다 — 원문, 내 언어 글자로 적은 발음, 내 언어로 옮긴 번역.
 
+**Ryrimate = Read Your Lyrics + mate** — 노래를 틀어 놓고 다른 일을 하는 동안 옆에서 가사를 읽어 주는 친구.
+
 ### 주요 기능
 - **표시 언어** — 한국어 · English · 日本語 · 简体中文. 앱 문구·발음·번역이 고른 언어를 따른다.
 - **가사 세 줄** — 원문 · 발음(한글 독음 / 로마자 / 가타카나) · 번역.
@@ -104,6 +108,8 @@ bcodeh3@gmail.com · [GitHub Issues](https://github.com/Backhong3/ryrimate/issue
 
 Ryrimate は、YouTube Music・Spotify・Apple Music で曲を再生すると、画面上の小さなウィンドウに同期歌詞を表示します。原文、あなたの文字で書いた読み方、あなたの言語への翻訳の3行です。
 
+**Ryrimate = Read Your Lyrics + mate** — 曲を流しながら別のことをしている間、そばで歌詞を読ませてくれる仲間。
+
 ### 主な機能
 - **表示言語** — 日本語・English・한국어・简体中文。アプリの文言・読み方・翻訳が選んだ言語に合わせて変わります。
 - **歌詞3行** — 原文・読み方(カタカナ / ローマ字 / ハングル)・翻訳。
@@ -147,6 +153,8 @@ bcodeh3@gmail.com · [GitHub Issues](https://github.com/Backhong3/ryrimate/issue
 ## 简体中文
 
 在 YouTube Music、Spotify 或 Apple Music 中播放歌曲时，Ryrimate 会在屏幕上方的小窗口中显示同步歌词：原文、用你熟悉的文字写出的发音，以及翻译成你的语言的译文。
+
+**Ryrimate = Read Your Lyrics + mate** — 边听歌边做别的事时，在一旁陪你读歌词的伙伴。
 
 ### 主要功能
 - **显示语言** — 简体中文 · English · 한국어 · 日本語。应用文字、发音和翻译都跟随所选语言。
