@@ -193,3 +193,6 @@ bcodeh3@gmail.com · [GitHub Issues](https://github.com/Backhong3/ryrimate/issue
 
 ### 联系方式
 bcodeh3@gmail.com · [GitHub Issues](https://github.com/Backhong3/ryrimate/issues)（公开平台，请勿填写个人信息）。
+
+### Policies and contact
+[Privacy Policy](https://backhong3.github.io/ryrimate/privacy.html) · [Terms of Use](https://backhong3.github.io/ryrimate/terms.html) · [Contact](https://backhong3.github.io/ryrimate/contact.html) · [For AI glasses makers](https://backhong3.github.io/ryrimate/ai-glasses.html). Partners and businesses: ryrimate.app@gmail.com
