@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://backhong3.github.io/ryrimate/sitemap.xml
