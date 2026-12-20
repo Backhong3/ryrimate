@@ -4,7 +4,7 @@
 
 **[English](#english) · [한국어](#한국어) · [日本語](#日本語) · [简体中文](#简体中文)**
 
-**[⬇ Ryrimate.apk](https://github.com/Backhong3/ryrimate/releases/latest/download/Ryrimate.apk)** (Android 8.0+) · [Releases](https://github.com/Backhong3/ryrimate/releases) · [Privacy policy](https://backhong3.github.io/ryrimate/privacy.html) · Contact: bcodeh3@gmail.com · [Issues](https://github.com/Backhong3/ryrimate/issues)
+**[⬇ Ryrimate.apk](https://github.com/Backhong3/ryrimate/releases/latest/download/Ryrimate.apk)** (Android 8.0+) · [Website](https://backhong3.github.io/ryrimate/) · [Releases](https://github.com/Backhong3/ryrimate/releases) · [Privacy policy](https://backhong3.github.io/ryrimate/privacy.html) · Contact: bcodeh3@gmail.com · [Issues](https://github.com/Backhong3/ryrimate/issues)
 
 <p>
 <img src="images/overlay.png" width="420" alt="Lyrics window: original, pronunciation and translation in four display languages">
