@@ -9,7 +9,7 @@
 <p>
 <img src="images/overlay.png" width="420" alt="Lyrics window: original, pronunciation and translation in four display languages">
 <img src="images/onboarding.png" width="210" alt="First-run guide: choose a language">
-<img src="images/focus.png" width="210" alt="Focus view: album cover, current lyric line and playback buttons">
+<img src="images/player.png" width="210" alt="First screen: player card with album cover, current lyric line and playback buttons">
 <img src="images/settings_about.png" width="210" alt="Settings: usage data, version, privacy policy, contact">
 </p>
 
@@ -24,7 +24,7 @@ Ryrimate shows synced lyrics in a small floating window while you play songs in 
 - **Three lines per lyric** — original · pronunciation (romaji / romanized Korean, Hangul, or Katakana) · translation.
 - **Songs in your own language** — only the original is shown (with the next line as a preview), without repeating it as pronunciation or translation. Mixed lines are handled per line.
 - **Album-art colors** — the lyric colors are picked from the album art. Size, font and opacity are adjustable.
-- **Focus view** — a full-screen player with a large album cover, playback buttons and the current lyric line. The floating window can also switch to an album-cover shape. The home-screen widget has a cover shape too, but it does not show lyrics.
+- **Player on the first screen** — album cover, the current lyric line and playback buttons at the top of the app, showing your text settings as you change them. Tap it for the full-screen player. When nothing is playing it keeps the last song you listened to. The floating window can also switch to an album-cover shape. The home-screen widget has a cover shape too, but it does not show lyrics.
 - **Sync correction** — tap the lyrics the moment a new line starts, or nudge by 0.1 s with Earlier / Later in the notification. The correction is remembered per song and per output device.
 - **Report** — the Report button in the notification lets you choose what is wrong (out of sync, wrong lyrics, pronunciation, translation, missing song …) and add a note.
 
@@ -71,7 +71,7 @@ Ryrimate 는 YouTube Music · Spotify · Apple Music 으로 노래를 틀면 화
 - **가사 세 줄** — 원문 · 발음(한글 독음 / 로마자 / 가타카나) · 번역.
 - **내 언어 곡** — 고른 언어와 같은 언어의 곡은 원문만 보여 주고 다음 줄을 미리 보여 준다. 발음·번역 칸에 같은 글을 되풀이하지 않는다. 한 곡 안에 섞인 다른 언어 줄은 줄마다 따로 처리한다.
 - **앨범아트 색** — 가사 색을 앨범아트에서 고른다. 글자 크기·글꼴·투명도 조절.
-- **집중 화면** — 큰 앨범 커버와 재생 버튼, 지금 가사를 전체 화면으로 본다. 떠 있는 창도 앨범 커버 모양으로 바꿀 수 있다. 홈 위젯에도 커버 모양이 있지만 가사는 나오지 않는다.
+- **첫 화면 플레이어** — 앱 맨 위에서 앨범 커버와 지금 가사, 재생 버튼을 함께 보고, 바꾼 글자 설정도 바로 확인한다. 누르면 전체 화면으로 커진다. 재생 중이 아니면 마지막으로 들은 곡이 남아 있다. 떠 있는 창도 앨범 커버 모양으로 바꿀 수 있다. 홈 위젯에도 커버 모양이 있지만 가사는 나오지 않는다.
 - **싱크 보정** — 새 줄이 시작되는 순간 가사를 탭하거나, 알림의 「빨리」·「늦게」로 0.1초씩 옮긴다. 보정값은 곡마다, 출력 기기마다 기억한다.
 - **신고** — 알림의 「신고」에서 무엇이 틀렸는지(싱크, 가사, 발음, 번역, 곡 없음 등) 고르고 메모를 붙인다.
 
@@ -118,7 +118,7 @@ Ryrimate は、YouTube Music・Spotify・Apple Music で曲を再生すると、
 - **歌詞3行** — 原文・読み方(カタカナ / ローマ字 / ハングル)・翻訳。
 - **自分の言語の曲** — 選んだ言語と同じ言語の曲は原文だけを表示し、次の行をプレビューします。読み方・翻訳に同じ文を繰り返しません。1曲の中に混ざった別の言語の行は行ごとに処理します。
 - **アルバムアートの色** — 歌詞の色をアルバムアートから選びます。文字サイズ・フォント・透明度も調整できます。
-- **集中画面** — 大きなジャケットと再生ボタン、今の歌詞を全画面で表示します。フローティング画面もジャケット表示に切り替えられます。ホーム画面のウィジェットにもジャケット表示がありますが、歌詞は出ません。
+- **最初の画面のプレーヤー** — アプリの上部でジャケット・今の歌詞・再生ボタンをまとめて表示し、変えた文字設定もすぐ確認できます。タップすると全画面になります。再生していないときは、最後に聴いた曲が残ります。フローティング画面もジャケット表示に切り替えられます。ホーム画面のウィジェットにもジャケット表示がありますが、歌詞は出ません。
 - **同期の補正** — 新しい行が始まる瞬間に歌詞をタップするか、通知の「早く」「遅く」で0.1秒ずつずらします。補正は曲ごと・出力機器ごとに記憶されます。
 - **報告** — 通知の「報告」から、何が違うか(同期・歌詞・読み方・翻訳・曲がない など)を選び、メモを付けられます。
 
@@ -165,7 +165,7 @@ bcodeh3@gmail.com · [GitHub Issues](https://github.com/Backhong3/ryrimate/issue
 - **每句三行** — 原文 · 发音（罗马音 / 韩文 / 片假名）· 翻译。
 - **母语歌曲** — 与所选语言相同的歌曲只显示原文，并预览下一句，不会在发音和翻译栏重复同样的文字。同一首歌里混入的其他语言歌词逐句处理。
 - **专辑封面配色** — 歌词颜色取自专辑封面。可调整字号、字体和透明度。
-- **专注界面** — 全屏显示大专辑封面、播放按钮和当前歌词。悬浮窗也可以切换为专辑封面样式。桌面小组件也有封面样式，但不显示歌词。
+- **首页播放器** — 在应用顶部同时显示专辑封面、当前歌词和播放按钮，修改文字设置后可立即看到效果。点一下即可全屏显示。没有播放时会保留上次听的歌曲。悬浮窗也可以切换为专辑封面样式。桌面小组件也有封面样式，但不显示歌词。
 - **同步校准** — 在新一句开始的瞬间点一下歌词，或用通知里的「提前」「推迟」每次调整 0.1 秒。校准值按歌曲、按输出设备分别记住。
 - **反馈** — 通过通知里的「反馈」选择问题类型（不同步、歌词、发音、翻译、没有这首歌等）并附上备注。
 
