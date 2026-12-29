@@ -24,7 +24,7 @@ Ryrimate shows synced lyrics in a small floating window while you play songs in 
 - **Three lines per lyric** — original · pronunciation (romaji / romanized Korean, Hangul, or Katakana) · translation.
 - **Songs in your own language** — only the original is shown (with the next line as a preview), without repeating it as pronunciation or translation. Mixed lines are handled per line.
 - **Album-art colors** — the lyric colors are picked from the album art. Size, font and opacity are adjustable.
-- **Playback bar** — cover, title and a play button at the bottom of every tab. Tap it for the full-screen player with a large cover, lyrics and playback buttons. When nothing is playing it keeps the last song you listened to. A lyrics preview stays at the top of the Style tab while you change the text settings. The floating window can also switch to an album-cover shape. The home-screen widget has a cover shape too, but it does not show lyrics.
+- **Playback bar** — cover, title and a play button at the bottom of every tab. Tap it or drag it up for the full-screen player with a large cover, lyrics and playback buttons. When nothing is playing it keeps the last song you listened to. A lyrics preview stays at the top of the Style tab while you change the text settings. The floating window can also switch to an album-cover shape. The home-screen widget has a cover shape too, but it does not show lyrics.
 - **Sync correction** — double-tap the lyrics the moment a new line starts (floating window or full-screen player), or nudge by 0.1 s with Earlier / Later in the notification. The correction is remembered per song and per output device.
 - **Report** — the Report button in the notification lets you choose what is wrong (out of sync, wrong lyrics, pronunciation, translation, missing song …) and add a note.
 
@@ -71,7 +71,7 @@ Ryrimate 는 YouTube Music · Spotify · Apple Music 으로 노래를 틀면 화
 - **가사 세 줄** — 원문 · 발음(한글 독음 / 로마자 / 가타카나) · 번역.
 - **내 언어 곡** — 고른 언어와 같은 언어의 곡은 원문만 보여 주고 다음 줄을 미리 보여 준다. 발음·번역 칸에 같은 글을 되풀이하지 않는다. 한 곡 안에 섞인 다른 언어 줄은 줄마다 따로 처리한다.
 - **앨범아트 색** — 가사 색을 앨범아트에서 고른다. 글자 크기·글꼴·투명도 조절.
-- **재생 바** — 모든 탭의 맨 아래에 커버·곡명·재생 버튼이 있다. 누르면 큰 커버와 가사, 재생 버튼이 있는 전체 화면이 열린다. 재생 중이 아니면 마지막으로 들은 곡이 남아 있다. 스타일 탭 위에는 가사 미리보기가 고정돼 바꾼 글자 설정이 바로 보인다. 떠 있는 창도 앨범 커버 모양으로 바꿀 수 있다. 홈 위젯에도 커버 모양이 있지만 가사는 나오지 않는다.
+- **재생 바** — 모든 탭의 맨 아래에 커버·곡명·재생 버튼이 있다. 누르거나 위로 끌면 큰 커버와 가사, 재생 버튼이 있는 전체 화면이 열린다. 재생 중이 아니면 마지막으로 들은 곡이 남아 있다. 스타일 탭 위에는 가사 미리보기가 고정돼 바꾼 글자 설정이 바로 보인다. 떠 있는 창도 앨범 커버 모양으로 바꿀 수 있다. 홈 위젯에도 커버 모양이 있지만 가사는 나오지 않는다.
 - **싱크 보정** — 새 줄이 시작되는 순간 가사를 두 번 탭하거나(떠 있는 창·전체 화면 모두), 알림의 「빨리」·「늦게」로 0.1초씩 옮긴다. 보정값은 곡마다, 출력 기기마다 기억한다.
 - **신고** — 알림의 「신고」에서 무엇이 틀렸는지(싱크, 가사, 발음, 번역, 곡 없음 등) 고르고 메모를 붙인다.
 
@@ -118,7 +118,7 @@ Ryrimate は、YouTube Music・Spotify・Apple Music で曲を再生すると、
 - **歌詞3行** — 原文・読み方(カタカナ / ローマ字 / ハングル)・翻訳。
 - **自分の言語の曲** — 選んだ言語と同じ言語の曲は原文だけを表示し、次の行をプレビューします。読み方・翻訳に同じ文を繰り返しません。1曲の中に混ざった別の言語の行は行ごとに処理します。
 - **アルバムアートの色** — 歌詞の色をアルバムアートから選びます。文字サイズ・フォント・透明度も調整できます。
-- **再生バー** — すべてのタブの一番下にジャケット・曲名・再生ボタンを表示します。タップすると、大きなジャケットと歌詞、再生ボタンのある全画面が開きます。再生していないときは、最後に聴いた曲が残ります。スタイルタブの上部には歌詞プレビューが固定され、変えた文字設定をすぐ確認できます。フローティング画面もジャケット表示に切り替えられます。ホーム画面のウィジェットにもジャケット表示がありますが、歌詞は出ません。
+- **再生バー** — すべてのタブの一番下にジャケット・曲名・再生ボタンを表示します。タップするか上に引くと、大きなジャケットと歌詞、再生ボタンのある全画面が開きます。再生していないときは、最後に聴いた曲が残ります。スタイルタブの上部には歌詞プレビューが固定され、変えた文字設定をすぐ確認できます。フローティング画面もジャケット表示に切り替えられます。ホーム画面のウィジェットにもジャケット表示がありますが、歌詞は出ません。
 - **同期の補正** — 新しい行が始まる瞬間に歌詞をダブルタップするか(フローティング画面・全画面とも)、通知の「早く」「遅く」で0.1秒ずつずらします。補正は曲ごと・出力機器ごとに記憶されます。
 - **報告** — 通知の「報告」から、何が違うか(同期・歌詞・読み方・翻訳・曲がない など)を選び、メモを付けられます。
 
@@ -165,7 +165,7 @@ bcodeh3@gmail.com · [GitHub Issues](https://github.com/Backhong3/ryrimate/issue
 - **每句三行** — 原文 · 发音（罗马音 / 韩文 / 片假名）· 翻译。
 - **母语歌曲** — 与所选语言相同的歌曲只显示原文，并预览下一句，不会在发音和翻译栏重复同样的文字。同一首歌里混入的其他语言歌词逐句处理。
 - **专辑封面配色** — 歌词颜色取自专辑封面。可调整字号、字体和透明度。
-- **播放栏** — 每个标签页底部都有封面、歌名和播放按钮。点一下即可打开带大封面、歌词和播放按钮的全屏界面。没有播放时会保留上次听的歌曲。样式页顶部固定显示歌词预览，修改文字设置后可立即看到效果。悬浮窗也可以切换为专辑封面样式。桌面小组件也有封面样式，但不显示歌词。
+- **播放栏** — 每个标签页底部都有封面、歌名和播放按钮。点一下或向上拖动即可打开带大封面、歌词和播放按钮的全屏界面。没有播放时会保留上次听的歌曲。样式页顶部固定显示歌词预览，修改文字设置后可立即看到效果。悬浮窗也可以切换为专辑封面样式。桌面小组件也有封面样式，但不显示歌词。
 - **同步校准** — 在新一句开始的瞬间双击歌词（悬浮窗和全屏界面均可），或用通知里的「提前」「推迟」每次调整 0.1 秒。校准值按歌曲、按输出设备分别记住。
 - **反馈** — 通过通知里的「反馈」选择问题类型（不同步、歌词、发音、翻译、没有这首歌等）并附上备注。
 
